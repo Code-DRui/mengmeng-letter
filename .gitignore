@@ -3,3 +3,4 @@ envelope.zip
 *.png
 tmp/
 .DS_Store
+!qrcode.png

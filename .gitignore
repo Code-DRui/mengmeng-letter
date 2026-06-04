@@ -4,3 +4,6 @@ envelope.zip
 tmp/
 .DS_Store
 !qrcode.png
+
+# Local Netlify folder
+.netlify
